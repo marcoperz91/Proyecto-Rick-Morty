@@ -1,0 +1,144 @@
+body {
+    background-image: url('imagenes/background-portal.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.card-body {
+    background-color: #7f4092;
+}
+
+
+header {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    padding-block: 50px;
+}
+
+header h1 {
+    color: rgb(0, 187, 234);
+    background-color: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    font-size: 2.5rem;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+
+p {
+    color: antiquewhite;
+    font-weight: bold;
+}
+
+#container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 40px;
+    margin: 40px;
+}
+
+
+.buscador {
+    color: whitesmoke;
+    display: inline-block;
+    background-color: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 8px 16px;
+    border-radius: 6px;
+}
+
+.busqueda {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-control {
+    background-color: rgb(177, 204, 177);
+}
+
+.form-select {
+    background-color: rgb(177, 204, 177);
+
+}
+
+
+.buscador h5 {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.cajaTextoBuscador {
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    padding: 0px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(127, 64, 146, 0.4);
+    border-color: rgb(127, 64, 146);
+    transform:
+        rotateX(3deg) rotateY(-3deg) scale(1.03);
+}
+
+
+.text-success {
+    background-color: #1f2f2a;
+    border-radius: 10px;
+    padding: 2px;
+    display: inline-block;
+}
+
+.text-danger {
+    background-color: #2f1f1f;
+    border-radius: 10px;
+    padding: 2px;
+    display: inline-block;
+}
+
+.text-unknown {
+    background-color: #757474;
+    border-radius: 10px;
+    padding: 2px;
+    display: inline-block;
+}
+
+.cajaTextoBuscador>div {
+    padding: 5px;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    padding: 10px 0px 50px 0px;
+    gap: 30px;
+}
+
+
+.btnNavegador {
+    background-color: rgba(127, 64, 146, 0.9);
+    font-family: "Permanent Marker", cursive;
+    font-size: 1.55rem;
+    color: #a6eeee;
+    text-align: center;
+}
+
+.btnNavegador:hover {
+    background-color: darkviolet;
+}
+
+.btnNavegador:disabled {
+    background-color: rgba(127, 64, 146, 0.9);
+}
